@@ -1,0 +1,631 @@
+date,lat,lon,port,species,catch_kg
+2023-01-02,-4.5,107.0,PPN Muara Baru,tongkol,3549.8
+2023-01-09,-4.5,107.0,PPN Muara Baru,kembung,3148.3
+2023-01-16,-4.5,107.0,PPN Muara Baru,layang,4888.9
+2023-01-23,-4.5,107.0,PPN Muara Baru,tongkol,6439.4
+2023-01-30,-4.5,107.0,PPN Muara Baru,tongkol,4661.4
+2023-02-06,-4.5,107.0,PPN Muara Baru,tongkol,8385.7
+2023-02-13,-4.5,107.0,PPN Muara Baru,tongkol,3340.8
+2023-02-20,-4.5,107.0,PPN Muara Baru,kembung,3577.9
+2023-02-27,-4.5,107.0,PPN Muara Baru,kembung,5930.3
+2023-03-06,-4.5,107.0,PPN Muara Baru,layang,7955.3
+2023-03-13,-4.5,107.0,PPN Muara Baru,kembung,6045.1
+2023-03-20,-4.5,107.0,PPN Muara Baru,layang,5236.6
+2023-03-27,-4.5,107.0,PPN Muara Baru,kembung,7146.3
+2023-04-03,-4.5,107.0,PPN Muara Baru,tongkol,7778.7
+2023-04-10,-4.5,107.0,PPN Muara Baru,kembung,8597.0
+2023-04-17,-4.5,107.0,PPN Muara Baru,layang,6423.0
+2023-04-24,-4.5,107.0,PPN Muara Baru,layang,7228.4
+2023-05-01,-4.5,107.0,PPN Muara Baru,kembung,6098.4
+2023-05-08,-4.5,107.0,PPN Muara Baru,tongkol,6387.7
+2023-05-15,-4.5,107.0,PPN Muara Baru,tongkol,6512.0
+2023-05-22,-4.5,107.0,PPN Muara Baru,tongkol,8521.2
+2023-05-29,-4.5,107.0,PPN Muara Baru,kembung,6226.0
+2023-06-05,-4.5,107.0,PPN Muara Baru,tongkol,8474.8
+2023-06-12,-4.5,107.0,PPN Muara Baru,layang,6107.6
+2023-06-19,-4.5,107.0,PPN Muara Baru,tongkol,7476.7
+2023-06-26,-4.5,107.0,PPN Muara Baru,tongkol,5290.1
+2023-07-03,-4.5,107.0,PPN Muara Baru,layang,8676.9
+2023-07-10,-4.5,107.0,PPN Muara Baru,layang,4243.7
+2023-07-17,-4.5,107.0,PPN Muara Baru,tongkol,5574.4
+2023-07-24,-4.5,107.0,PPN Muara Baru,tongkol,6325.6
+2023-07-31,-4.5,107.0,PPN Muara Baru,tongkol,7541.1
+2023-08-07,-4.5,107.0,PPN Muara Baru,tongkol,6280.7
+2023-08-14,-4.5,107.0,PPN Muara Baru,tongkol,5290.9
+2023-08-21,-4.5,107.0,PPN Muara Baru,layang,8327.2
+2023-08-28,-4.5,107.0,PPN Muara Baru,tongkol,8490.8
+2023-09-04,-4.5,107.0,PPN Muara Baru,layang,7623.6
+2023-09-11,-4.5,107.0,PPN Muara Baru,tongkol,5780.3
+2023-09-18,-4.5,107.0,PPN Muara Baru,tongkol,3942.0
+2023-09-25,-4.5,107.0,PPN Muara Baru,layang,5827.5
+2023-10-02,-4.5,107.0,PPN Muara Baru,kembung,7146.6
+2023-10-09,-4.5,107.0,PPN Muara Baru,layang,6352.2
+2023-10-16,-4.5,107.0,PPN Muara Baru,tongkol,4353.3
+2023-10-23,-4.5,107.0,PPN Muara Baru,layang,6577.7
+2023-10-30,-4.5,107.0,PPN Muara Baru,layang,4862.9
+2023-11-06,-4.5,107.0,PPN Muara Baru,kembung,6638.7
+2023-11-13,-4.5,107.0,PPN Muara Baru,kembung,4434.4
+2023-11-20,-4.5,107.0,PPN Muara Baru,tongkol,10627.0
+2023-11-27,-4.5,107.0,PPN Muara Baru,layang,4055.4
+2023-12-04,-4.5,107.0,PPN Muara Baru,tongkol,4967.6
+2023-12-11,-4.5,107.0,PPN Muara Baru,kembung,1519.4
+2023-12-18,-4.5,107.0,PPN Muara Baru,layang,3688.5
+2023-12-25,-4.5,107.0,PPN Muara Baru,layang,5114.2
+2024-01-01,-4.5,107.0,PPN Muara Baru,tongkol,3967.2
+2024-01-08,-4.5,107.0,PPN Muara Baru,kembung,8678.2
+2024-01-15,-4.5,107.0,PPN Muara Baru,tongkol,3269.3
+2024-01-22,-4.5,107.0,PPN Muara Baru,layang,9692.0
+2024-01-29,-4.5,107.0,PPN Muara Baru,kembung,4090.8
+2024-02-05,-4.5,107.0,PPN Muara Baru,kembung,3453.6
+2024-02-12,-4.5,107.0,PPN Muara Baru,layang,4470.0
+2024-02-19,-4.5,107.0,PPN Muara Baru,tongkol,6469.7
+2024-02-26,-4.5,107.0,PPN Muara Baru,kembung,4719.2
+2024-03-04,-4.5,107.0,PPN Muara Baru,kembung,6001.8
+2024-03-11,-4.5,107.0,PPN Muara Baru,tongkol,6288.2
+2024-03-18,-4.5,107.0,PPN Muara Baru,kembung,10238.5
+2024-03-25,-4.5,107.0,PPN Muara Baru,layang,5847.4
+2024-04-01,-4.5,107.0,PPN Muara Baru,layang,6598.5
+2024-04-08,-4.5,107.0,PPN Muara Baru,tongkol,8609.2
+2024-04-15,-4.5,107.0,PPN Muara Baru,kembung,7709.4
+2024-04-22,-4.5,107.0,PPN Muara Baru,tongkol,7852.3
+2024-04-29,-4.5,107.0,PPN Muara Baru,tongkol,9812.1
+2024-05-06,-4.5,107.0,PPN Muara Baru,kembung,4550.6
+2024-05-13,-4.5,107.0,PPN Muara Baru,tongkol,6410.6
+2024-05-20,-4.5,107.0,PPN Muara Baru,layang,6665.1
+2024-05-27,-4.5,107.0,PPN Muara Baru,kembung,5394.1
+2024-06-03,-4.5,107.0,PPN Muara Baru,layang,4905.5
+2024-06-10,-4.5,107.0,PPN Muara Baru,kembung,6748.0
+2024-06-17,-4.5,107.0,PPN Muara Baru,tongkol,6012.9
+2024-06-24,-4.5,107.0,PPN Muara Baru,tongkol,7378.5
+2024-07-01,-4.5,107.0,PPN Muara Baru,tongkol,8606.4
+2024-07-08,-4.5,107.0,PPN Muara Baru,tongkol,10597.6
+2024-07-15,-4.5,107.0,PPN Muara Baru,tongkol,6672.6
+2024-07-22,-4.5,107.0,PPN Muara Baru,layang,4978.7
+2024-07-29,-4.5,107.0,PPN Muara Baru,tongkol,4631.7
+2024-08-05,-4.5,107.0,PPN Muara Baru,layang,8465.9
+2024-08-12,-4.5,107.0,PPN Muara Baru,tongkol,6300.3
+2024-08-19,-4.5,107.0,PPN Muara Baru,kembung,5828.7
+2024-08-26,-4.5,107.0,PPN Muara Baru,tongkol,5950.8
+2024-09-02,-4.5,107.0,PPN Muara Baru,tongkol,7154.7
+2024-09-09,-4.5,107.0,PPN Muara Baru,tongkol,11437.8
+2024-09-16,-4.5,107.0,PPN Muara Baru,layang,6596.1
+2024-09-23,-4.5,107.0,PPN Muara Baru,layang,7870.7
+2024-09-30,-4.5,107.0,PPN Muara Baru,layang,8819.0
+2024-10-07,-4.5,107.0,PPN Muara Baru,kembung,6409.3
+2024-10-14,-4.5,107.0,PPN Muara Baru,tongkol,9575.4
+2024-10-21,-4.5,107.0,PPN Muara Baru,layang,7998.6
+2024-10-28,-4.5,107.0,PPN Muara Baru,tongkol,3646.6
+2024-11-04,-4.5,107.0,PPN Muara Baru,kembung,5023.9
+2024-11-11,-4.5,107.0,PPN Muara Baru,kembung,3643.2
+2024-11-18,-4.5,107.0,PPN Muara Baru,tongkol,5055.2
+2024-11-25,-4.5,107.0,PPN Muara Baru,kembung,8046.6
+2024-12-02,-4.5,107.0,PPN Muara Baru,kembung,4674.8
+2024-12-09,-4.5,107.0,PPN Muara Baru,tongkol,3639.5
+2024-12-16,-4.5,107.0,PPN Muara Baru,layang,1465.5
+2024-12-23,-4.5,107.0,PPN Muara Baru,layang,4647.8
+2024-12-30,-4.5,107.0,PPN Muara Baru,kembung,9443.6
+2023-01-02,-5.0,108.5,PPN Kejawanan,layang,9231.7
+2023-01-09,-5.0,108.5,PPN Kejawanan,tongkol,4859.8
+2023-01-16,-5.0,108.5,PPN Kejawanan,tongkol,7048.6
+2023-01-23,-5.0,108.5,PPN Kejawanan,tongkol,8766.9
+2023-01-30,-5.0,108.5,PPN Kejawanan,tongkol,6400.3
+2023-02-06,-5.0,108.5,PPN Kejawanan,layang,5829.5
+2023-02-13,-5.0,108.5,PPN Kejawanan,kembung,6260.9
+2023-02-20,-5.0,108.5,PPN Kejawanan,layang,6607.8
+2023-02-27,-5.0,108.5,PPN Kejawanan,kembung,6141.3
+2023-03-06,-5.0,108.5,PPN Kejawanan,kembung,11225.0
+2023-03-13,-5.0,108.5,PPN Kejawanan,tongkol,2654.0
+2023-03-20,-5.0,108.5,PPN Kejawanan,tongkol,9772.3
+2023-03-27,-5.0,108.5,PPN Kejawanan,layang,6149.8
+2023-04-03,-5.0,108.5,PPN Kejawanan,tongkol,5635.3
+2023-04-10,-5.0,108.5,PPN Kejawanan,kembung,4725.1
+2023-04-17,-5.0,108.5,PPN Kejawanan,tongkol,9498.4
+2023-04-24,-5.0,108.5,PPN Kejawanan,layang,7801.1
+2023-05-01,-5.0,108.5,PPN Kejawanan,kembung,6256.8
+2023-05-08,-5.0,108.5,PPN Kejawanan,tongkol,5003.6
+2023-05-15,-5.0,108.5,PPN Kejawanan,kembung,7404.9
+2023-05-22,-5.0,108.5,PPN Kejawanan,tongkol,5463.1
+2023-05-29,-5.0,108.5,PPN Kejawanan,layang,4452.7
+2023-06-05,-5.0,108.5,PPN Kejawanan,layang,6932.6
+2023-06-12,-5.0,108.5,PPN Kejawanan,tongkol,4844.2
+2023-06-19,-5.0,108.5,PPN Kejawanan,kembung,4963.5
+2023-06-26,-5.0,108.5,PPN Kejawanan,kembung,7300.7
+2023-07-03,-5.0,108.5,PPN Kejawanan,tongkol,6500.3
+2023-07-10,-5.0,108.5,PPN Kejawanan,layang,16442.2
+2023-07-17,-5.0,108.5,PPN Kejawanan,kembung,5634.9
+2023-07-24,-5.0,108.5,PPN Kejawanan,tongkol,4224.8
+2023-07-31,-5.0,108.5,PPN Kejawanan,kembung,9018.7
+2023-08-07,-5.0,108.5,PPN Kejawanan,layang,5352.4
+2023-08-14,-5.0,108.5,PPN Kejawanan,tongkol,8638.0
+2023-08-21,-5.0,108.5,PPN Kejawanan,kembung,5228.4
+2023-08-28,-5.0,108.5,PPN Kejawanan,tongkol,6700.1
+2023-09-04,-5.0,108.5,PPN Kejawanan,tongkol,9507.6
+2023-09-11,-5.0,108.5,PPN Kejawanan,layang,5591.3
+2023-09-18,-5.0,108.5,PPN Kejawanan,kembung,9157.6
+2023-09-25,-5.0,108.5,PPN Kejawanan,kembung,7500.5
+2023-10-02,-5.0,108.5,PPN Kejawanan,kembung,8872.3
+2023-10-09,-5.0,108.5,PPN Kejawanan,tongkol,7173.3
+2023-10-16,-5.0,108.5,PPN Kejawanan,layang,11590.2
+2023-10-23,-5.0,108.5,PPN Kejawanan,kembung,3521.1
+2023-10-30,-5.0,108.5,PPN Kejawanan,kembung,7271.7
+2023-11-06,-5.0,108.5,PPN Kejawanan,tongkol,7908.4
+2023-11-13,-5.0,108.5,PPN Kejawanan,tongkol,7596.2
+2023-11-20,-5.0,108.5,PPN Kejawanan,kembung,3540.8
+2023-11-27,-5.0,108.5,PPN Kejawanan,kembung,6569.7
+2023-12-04,-5.0,108.5,PPN Kejawanan,tongkol,9831.6
+2023-12-11,-5.0,108.5,PPN Kejawanan,layang,6410.7
+2023-12-18,-5.0,108.5,PPN Kejawanan,tongkol,3419.9
+2023-12-25,-5.0,108.5,PPN Kejawanan,layang,6224.7
+2024-01-01,-5.0,108.5,PPN Kejawanan,kembung,8715.1
+2024-01-08,-5.0,108.5,PPN Kejawanan,kembung,5116.1
+2024-01-15,-5.0,108.5,PPN Kejawanan,kembung,5842.1
+2024-01-22,-5.0,108.5,PPN Kejawanan,tongkol,5757.0
+2024-01-29,-5.0,108.5,PPN Kejawanan,layang,7825.6
+2024-02-05,-5.0,108.5,PPN Kejawanan,tongkol,5873.1
+2024-02-12,-5.0,108.5,PPN Kejawanan,kembung,6276.6
+2024-02-19,-5.0,108.5,PPN Kejawanan,tongkol,5441.5
+2024-02-26,-5.0,108.5,PPN Kejawanan,kembung,5316.1
+2024-03-04,-5.0,108.5,PPN Kejawanan,tongkol,6849.1
+2024-03-11,-5.0,108.5,PPN Kejawanan,layang,7344.1
+2024-03-18,-5.0,108.5,PPN Kejawanan,tongkol,7945.0
+2024-03-25,-5.0,108.5,PPN Kejawanan,tongkol,6547.8
+2024-04-01,-5.0,108.5,PPN Kejawanan,tongkol,5306.9
+2024-04-08,-5.0,108.5,PPN Kejawanan,kembung,12108.0
+2024-04-15,-5.0,108.5,PPN Kejawanan,kembung,7543.8
+2024-04-22,-5.0,108.5,PPN Kejawanan,tongkol,4648.4
+2024-04-29,-5.0,108.5,PPN Kejawanan,tongkol,8882.5
+2024-05-06,-5.0,108.5,PPN Kejawanan,tongkol,5539.7
+2024-05-13,-5.0,108.5,PPN Kejawanan,layang,6371.2
+2024-05-20,-5.0,108.5,PPN Kejawanan,layang,9915.8
+2024-05-27,-5.0,108.5,PPN Kejawanan,layang,8551.4
+2024-06-03,-5.0,108.5,PPN Kejawanan,kembung,8250.8
+2024-06-10,-5.0,108.5,PPN Kejawanan,layang,6928.8
+2024-06-17,-5.0,108.5,PPN Kejawanan,tongkol,3240.7
+2024-06-24,-5.0,108.5,PPN Kejawanan,tongkol,8164.6
+2024-07-01,-5.0,108.5,PPN Kejawanan,layang,3950.1
+2024-07-08,-5.0,108.5,PPN Kejawanan,kembung,2899.1
+2024-07-15,-5.0,108.5,PPN Kejawanan,tongkol,5488.7
+2024-07-22,-5.0,108.5,PPN Kejawanan,kembung,5307.4
+2024-07-29,-5.0,108.5,PPN Kejawanan,layang,7073.3
+2024-08-05,-5.0,108.5,PPN Kejawanan,tongkol,10896.5
+2024-08-12,-5.0,108.5,PPN Kejawanan,tongkol,8231.0
+2024-08-19,-5.0,108.5,PPN Kejawanan,layang,6970.7
+2024-08-26,-5.0,108.5,PPN Kejawanan,tongkol,6483.8
+2024-09-02,-5.0,108.5,PPN Kejawanan,tongkol,6685.0
+2024-09-09,-5.0,108.5,PPN Kejawanan,kembung,7126.7
+2024-09-16,-5.0,108.5,PPN Kejawanan,layang,7641.2
+2024-09-23,-5.0,108.5,PPN Kejawanan,kembung,11689.0
+2024-09-30,-5.0,108.5,PPN Kejawanan,layang,5011.2
+2024-10-07,-5.0,108.5,PPN Kejawanan,kembung,7508.9
+2024-10-14,-5.0,108.5,PPN Kejawanan,kembung,5035.8
+2024-10-21,-5.0,108.5,PPN Kejawanan,kembung,5825.5
+2024-10-28,-5.0,108.5,PPN Kejawanan,tongkol,4552.5
+2024-11-04,-5.0,108.5,PPN Kejawanan,layang,10105.2
+2024-11-11,-5.0,108.5,PPN Kejawanan,tongkol,8548.0
+2024-11-18,-5.0,108.5,PPN Kejawanan,tongkol,5660.2
+2024-11-25,-5.0,108.5,PPN Kejawanan,kembung,5541.3
+2024-12-02,-5.0,108.5,PPN Kejawanan,layang,9485.8
+2024-12-09,-5.0,108.5,PPN Kejawanan,tongkol,6640.2
+2024-12-16,-5.0,108.5,PPN Kejawanan,tongkol,4292.9
+2024-12-23,-5.0,108.5,PPN Kejawanan,tongkol,6062.6
+2024-12-30,-5.0,108.5,PPN Kejawanan,tongkol,5504.8
+2023-01-02,-5.5,110.0,PPN Kejawanan,tongkol,6401.1
+2023-01-09,-5.5,110.0,PPN Kejawanan,layang,5373.3
+2023-01-16,-5.5,110.0,PPN Kejawanan,tongkol,5520.3
+2023-01-23,-5.5,110.0,PPN Kejawanan,kembung,4206.2
+2023-01-30,-5.5,110.0,PPN Kejawanan,layang,4989.8
+2023-02-06,-5.5,110.0,PPN Kejawanan,kembung,6090.9
+2023-02-13,-5.5,110.0,PPN Kejawanan,kembung,8339.6
+2023-02-20,-5.5,110.0,PPN Kejawanan,layang,3811.5
+2023-02-27,-5.5,110.0,PPN Kejawanan,tongkol,10082.1
+2023-03-06,-5.5,110.0,PPN Kejawanan,kembung,5673.4
+2023-03-13,-5.5,110.0,PPN Kejawanan,layang,6740.9
+2023-03-20,-5.5,110.0,PPN Kejawanan,kembung,4482.3
+2023-03-27,-5.5,110.0,PPN Kejawanan,kembung,8071.7
+2023-04-03,-5.5,110.0,PPN Kejawanan,layang,5526.1
+2023-04-10,-5.5,110.0,PPN Kejawanan,layang,8317.8
+2023-04-17,-5.5,110.0,PPN Kejawanan,layang,10926.1
+2023-04-24,-5.5,110.0,PPN Kejawanan,kembung,8666.7
+2023-05-01,-5.5,110.0,PPN Kejawanan,kembung,8455.2
+2023-05-08,-5.5,110.0,PPN Kejawanan,kembung,6650.7
+2023-05-15,-5.5,110.0,PPN Kejawanan,layang,9434.3
+2023-05-22,-5.5,110.0,PPN Kejawanan,layang,9347.8
+2023-05-29,-5.5,110.0,PPN Kejawanan,kembung,6438.5
+2023-06-05,-5.5,110.0,PPN Kejawanan,kembung,7767.6
+2023-06-12,-5.5,110.0,PPN Kejawanan,kembung,7361.7
+2023-06-19,-5.5,110.0,PPN Kejawanan,tongkol,6717.0
+2023-06-26,-5.5,110.0,PPN Kejawanan,layang,7101.4
+2023-07-03,-5.5,110.0,PPN Kejawanan,kembung,5033.5
+2023-07-10,-5.5,110.0,PPN Kejawanan,tongkol,4696.4
+2023-07-17,-5.5,110.0,PPN Kejawanan,kembung,7469.2
+2023-07-24,-5.5,110.0,PPN Kejawanan,tongkol,8206.6
+2023-07-31,-5.5,110.0,PPN Kejawanan,layang,4843.4
+2023-08-07,-5.5,110.0,PPN Kejawanan,layang,9437.0
+2023-08-14,-5.5,110.0,PPN Kejawanan,tongkol,8398.6
+2023-08-21,-5.5,110.0,PPN Kejawanan,layang,5970.6
+2023-08-28,-5.5,110.0,PPN Kejawanan,layang,4889.4
+2023-09-04,-5.5,110.0,PPN Kejawanan,layang,7295.3
+2023-09-11,-5.5,110.0,PPN Kejawanan,layang,8490.2
+2023-09-18,-5.5,110.0,PPN Kejawanan,tongkol,5999.6
+2023-09-25,-5.5,110.0,PPN Kejawanan,layang,4218.8
+2023-10-02,-5.5,110.0,PPN Kejawanan,tongkol,6642.1
+2023-10-09,-5.5,110.0,PPN Kejawanan,layang,5686.7
+2023-10-16,-5.5,110.0,PPN Kejawanan,tongkol,9067.8
+2023-10-23,-5.5,110.0,PPN Kejawanan,layang,7265.6
+2023-10-30,-5.5,110.0,PPN Kejawanan,layang,7946.1
+2023-11-06,-5.5,110.0,PPN Kejawanan,tongkol,10274.2
+2023-11-13,-5.5,110.0,PPN Kejawanan,tongkol,3089.6
+2023-11-20,-5.5,110.0,PPN Kejawanan,layang,5808.7
+2023-11-27,-5.5,110.0,PPN Kejawanan,tongkol,6974.0
+2023-12-04,-5.5,110.0,PPN Kejawanan,kembung,6852.9
+2023-12-11,-5.5,110.0,PPN Kejawanan,tongkol,3903.3
+2023-12-18,-5.5,110.0,PPN Kejawanan,kembung,4162.2
+2023-12-25,-5.5,110.0,PPN Kejawanan,tongkol,6529.6
+2024-01-01,-5.5,110.0,PPN Kejawanan,layang,4450.0
+2024-01-08,-5.5,110.0,PPN Kejawanan,layang,4273.5
+2024-01-15,-5.5,110.0,PPN Kejawanan,tongkol,4447.6
+2024-01-22,-5.5,110.0,PPN Kejawanan,tongkol,4933.6
+2024-01-29,-5.5,110.0,PPN Kejawanan,tongkol,8205.9
+2024-02-05,-5.5,110.0,PPN Kejawanan,kembung,12135.1
+2024-02-12,-5.5,110.0,PPN Kejawanan,kembung,9901.3
+2024-02-19,-5.5,110.0,PPN Kejawanan,layang,10474.2
+2024-02-26,-5.5,110.0,PPN Kejawanan,tongkol,7001.6
+2024-03-04,-5.5,110.0,PPN Kejawanan,kembung,5562.5
+2024-03-11,-5.5,110.0,PPN Kejawanan,kembung,6554.8
+2024-03-18,-5.5,110.0,PPN Kejawanan,layang,5528.6
+2024-03-25,-5.5,110.0,PPN Kejawanan,tongkol,11331.2
+2024-04-01,-5.5,110.0,PPN Kejawanan,kembung,6844.7
+2024-04-08,-5.5,110.0,PPN Kejawanan,tongkol,8622.7
+2024-04-15,-5.5,110.0,PPN Kejawanan,kembung,7682.6
+2024-04-22,-5.5,110.0,PPN Kejawanan,layang,10008.2
+2024-04-29,-5.5,110.0,PPN Kejawanan,kembung,11062.8
+2024-05-06,-5.5,110.0,PPN Kejawanan,kembung,9004.7
+2024-05-13,-5.5,110.0,PPN Kejawanan,tongkol,6682.7
+2024-05-20,-5.5,110.0,PPN Kejawanan,kembung,14739.9
+2024-05-27,-5.5,110.0,PPN Kejawanan,layang,6749.0
+2024-06-03,-5.5,110.0,PPN Kejawanan,layang,5290.5
+2024-06-10,-5.5,110.0,PPN Kejawanan,kembung,8747.1
+2024-06-17,-5.5,110.0,PPN Kejawanan,kembung,4921.7
+2024-06-24,-5.5,110.0,PPN Kejawanan,layang,11817.7
+2024-07-01,-5.5,110.0,PPN Kejawanan,kembung,5646.2
+2024-07-08,-5.5,110.0,PPN Kejawanan,kembung,8741.0
+2024-07-15,-5.5,110.0,PPN Kejawanan,kembung,4952.6
+2024-07-22,-5.5,110.0,PPN Kejawanan,layang,5014.5
+2024-07-29,-5.5,110.0,PPN Kejawanan,tongkol,4658.2
+2024-08-05,-5.5,110.0,PPN Kejawanan,kembung,6805.8
+2024-08-12,-5.5,110.0,PPN Kejawanan,tongkol,9414.3
+2024-08-19,-5.5,110.0,PPN Kejawanan,layang,8896.6
+2024-08-26,-5.5,110.0,PPN Kejawanan,layang,7291.8
+2024-09-02,-5.5,110.0,PPN Kejawanan,kembung,8250.7
+2024-09-09,-5.5,110.0,PPN Kejawanan,layang,6668.4
+2024-09-16,-5.5,110.0,PPN Kejawanan,tongkol,7892.9
+2024-09-23,-5.5,110.0,PPN Kejawanan,tongkol,6723.7
+2024-09-30,-5.5,110.0,PPN Kejawanan,tongkol,9237.6
+2024-10-07,-5.5,110.0,PPN Kejawanan,kembung,8395.6
+2024-10-14,-5.5,110.0,PPN Kejawanan,kembung,5223.2
+2024-10-21,-5.5,110.0,PPN Kejawanan,tongkol,11600.9
+2024-10-28,-5.5,110.0,PPN Kejawanan,layang,6938.4
+2024-11-04,-5.5,110.0,PPN Kejawanan,layang,5626.6
+2024-11-11,-5.5,110.0,PPN Kejawanan,kembung,9476.5
+2024-11-18,-5.5,110.0,PPN Kejawanan,kembung,5103.7
+2024-11-25,-5.5,110.0,PPN Kejawanan,layang,6654.8
+2024-12-02,-5.5,110.0,PPN Kejawanan,tongkol,4511.9
+2024-12-09,-5.5,110.0,PPN Kejawanan,kembung,7293.9
+2024-12-16,-5.5,110.0,PPN Kejawanan,kembung,7463.9
+2024-12-23,-5.5,110.0,PPN Kejawanan,kembung,8808.2
+2024-12-30,-5.5,110.0,PPN Kejawanan,tongkol,3948.9
+2023-01-02,-6.0,107.5,PPN Muara Baru,kembung,4263.8
+2023-01-09,-6.0,107.5,PPN Muara Baru,tongkol,5151.5
+2023-01-16,-6.0,107.5,PPN Muara Baru,tongkol,11778.5
+2023-01-23,-6.0,107.5,PPN Muara Baru,kembung,4320.2
+2023-01-30,-6.0,107.5,PPN Muara Baru,tongkol,3549.6
+2023-02-06,-6.0,107.5,PPN Muara Baru,tongkol,3352.5
+2023-02-13,-6.0,107.5,PPN Muara Baru,tongkol,5280.8
+2023-02-20,-6.0,107.5,PPN Muara Baru,tongkol,4489.4
+2023-02-27,-6.0,107.5,PPN Muara Baru,layang,9053.4
+2023-03-06,-6.0,107.5,PPN Muara Baru,layang,4147.2
+2023-03-13,-6.0,107.5,PPN Muara Baru,tongkol,5173.0
+2023-03-20,-6.0,107.5,PPN Muara Baru,layang,4809.9
+2023-03-27,-6.0,107.5,PPN Muara Baru,kembung,3999.0
+2023-04-03,-6.0,107.5,PPN Muara Baru,layang,6695.7
+2023-04-10,-6.0,107.5,PPN Muara Baru,layang,7391.0
+2023-04-17,-6.0,107.5,PPN Muara Baru,kembung,5832.3
+2023-04-24,-6.0,107.5,PPN Muara Baru,layang,11912.3
+2023-05-01,-6.0,107.5,PPN Muara Baru,tongkol,5334.4
+2023-05-08,-6.0,107.5,PPN Muara Baru,tongkol,6902.1
+2023-05-15,-6.0,107.5,PPN Muara Baru,kembung,6220.0
+2023-05-22,-6.0,107.5,PPN Muara Baru,tongkol,10890.9
+2023-05-29,-6.0,107.5,PPN Muara Baru,tongkol,6309.3
+2023-06-05,-6.0,107.5,PPN Muara Baru,layang,7612.3
+2023-06-12,-6.0,107.5,PPN Muara Baru,tongkol,5126.0
+2023-06-19,-6.0,107.5,PPN Muara Baru,kembung,4984.0
+2023-06-26,-6.0,107.5,PPN Muara Baru,kembung,8097.7
+2023-07-03,-6.0,107.5,PPN Muara Baru,kembung,4536.8
+2023-07-10,-6.0,107.5,PPN Muara Baru,tongkol,4233.8
+2023-07-17,-6.0,107.5,PPN Muara Baru,layang,10020.7
+2023-07-24,-6.0,107.5,PPN Muara Baru,kembung,6879.2
+2023-07-31,-6.0,107.5,PPN Muara Baru,tongkol,11511.8
+2023-08-07,-6.0,107.5,PPN Muara Baru,kembung,7425.6
+2023-08-14,-6.0,107.5,PPN Muara Baru,kembung,9618.7
+2023-08-21,-6.0,107.5,PPN Muara Baru,layang,7666.1
+2023-08-28,-6.0,107.5,PPN Muara Baru,kembung,5236.7
+2023-09-04,-6.0,107.5,PPN Muara Baru,layang,5753.6
+2023-09-11,-6.0,107.5,PPN Muara Baru,layang,8659.0
+2023-09-18,-6.0,107.5,PPN Muara Baru,layang,7892.9
+2023-09-25,-6.0,107.5,PPN Muara Baru,kembung,5304.4
+2023-10-02,-6.0,107.5,PPN Muara Baru,layang,5804.9
+2023-10-09,-6.0,107.5,PPN Muara Baru,tongkol,9919.0
+2023-10-16,-6.0,107.5,PPN Muara Baru,layang,3201.6
+2023-10-23,-6.0,107.5,PPN Muara Baru,kembung,8393.6
+2023-10-30,-6.0,107.5,PPN Muara Baru,tongkol,3687.9
+2023-11-06,-6.0,107.5,PPN Muara Baru,layang,4898.1
+2023-11-13,-6.0,107.5,PPN Muara Baru,tongkol,9200.1
+2023-11-20,-6.0,107.5,PPN Muara Baru,layang,6963.4
+2023-11-27,-6.0,107.5,PPN Muara Baru,kembung,4339.1
+2023-12-04,-6.0,107.5,PPN Muara Baru,kembung,5068.8
+2023-12-11,-6.0,107.5,PPN Muara Baru,tongkol,6097.7
+2023-12-18,-6.0,107.5,PPN Muara Baru,kembung,4424.4
+2023-12-25,-6.0,107.5,PPN Muara Baru,tongkol,4643.2
+2024-01-01,-6.0,107.5,PPN Muara Baru,tongkol,5527.5
+2024-01-08,-6.0,107.5,PPN Muara Baru,layang,3731.1
+2024-01-15,-6.0,107.5,PPN Muara Baru,tongkol,10313.3
+2024-01-22,-6.0,107.5,PPN Muara Baru,layang,5386.4
+2024-01-29,-6.0,107.5,PPN Muara Baru,layang,3686.2
+2024-02-05,-6.0,107.5,PPN Muara Baru,tongkol,5738.1
+2024-02-12,-6.0,107.5,PPN Muara Baru,layang,3153.7
+2024-02-19,-6.0,107.5,PPN Muara Baru,kembung,4321.3
+2024-02-26,-6.0,107.5,PPN Muara Baru,layang,4689.4
+2024-03-04,-6.0,107.5,PPN Muara Baru,layang,6615.6
+2024-03-11,-6.0,107.5,PPN Muara Baru,kembung,4943.4
+2024-03-18,-6.0,107.5,PPN Muara Baru,layang,4350.2
+2024-03-25,-6.0,107.5,PPN Muara Baru,layang,4057.9
+2024-04-01,-6.0,107.5,PPN Muara Baru,layang,7507.5
+2024-04-08,-6.0,107.5,PPN Muara Baru,layang,4953.8
+2024-04-15,-6.0,107.5,PPN Muara Baru,kembung,4630.9
+2024-04-22,-6.0,107.5,PPN Muara Baru,layang,9732.8
+2024-04-29,-6.0,107.5,PPN Muara Baru,tongkol,5253.9
+2024-05-06,-6.0,107.5,PPN Muara Baru,tongkol,7540.6
+2024-05-13,-6.0,107.5,PPN Muara Baru,kembung,6487.3
+2024-05-20,-6.0,107.5,PPN Muara Baru,tongkol,7350.4
+2024-05-27,-6.0,107.5,PPN Muara Baru,layang,5656.0
+2024-06-03,-6.0,107.5,PPN Muara Baru,layang,6366.2
+2024-06-10,-6.0,107.5,PPN Muara Baru,kembung,6987.3
+2024-06-17,-6.0,107.5,PPN Muara Baru,layang,7728.9
+2024-06-24,-6.0,107.5,PPN Muara Baru,tongkol,7958.4
+2024-07-01,-6.0,107.5,PPN Muara Baru,kembung,7534.4
+2024-07-08,-6.0,107.5,PPN Muara Baru,layang,9070.6
+2024-07-15,-6.0,107.5,PPN Muara Baru,tongkol,6660.5
+2024-07-22,-6.0,107.5,PPN Muara Baru,kembung,8116.9
+2024-07-29,-6.0,107.5,PPN Muara Baru,tongkol,9797.5
+2024-08-05,-6.0,107.5,PPN Muara Baru,tongkol,6018.1
+2024-08-12,-6.0,107.5,PPN Muara Baru,kembung,7086.5
+2024-08-19,-6.0,107.5,PPN Muara Baru,kembung,7162.4
+2024-08-26,-6.0,107.5,PPN Muara Baru,kembung,6571.7
+2024-09-02,-6.0,107.5,PPN Muara Baru,kembung,4293.5
+2024-09-09,-6.0,107.5,PPN Muara Baru,kembung,4206.7
+2024-09-16,-6.0,107.5,PPN Muara Baru,kembung,6462.8
+2024-09-23,-6.0,107.5,PPN Muara Baru,tongkol,10104.0
+2024-09-30,-6.0,107.5,PPN Muara Baru,kembung,5514.2
+2024-10-07,-6.0,107.5,PPN Muara Baru,layang,6898.5
+2024-10-14,-6.0,107.5,PPN Muara Baru,tongkol,5511.9
+2024-10-21,-6.0,107.5,PPN Muara Baru,tongkol,6213.1
+2024-10-28,-6.0,107.5,PPN Muara Baru,kembung,7344.2
+2024-11-04,-6.0,107.5,PPN Muara Baru,tongkol,6201.2
+2024-11-11,-6.0,107.5,PPN Muara Baru,kembung,7030.7
+2024-11-18,-6.0,107.5,PPN Muara Baru,tongkol,10464.0
+2024-11-25,-6.0,107.5,PPN Muara Baru,kembung,7682.3
+2024-12-02,-6.0,107.5,PPN Muara Baru,tongkol,11998.5
+2024-12-09,-6.0,107.5,PPN Muara Baru,kembung,6376.2
+2024-12-16,-6.0,107.5,PPN Muara Baru,kembung,3009.6
+2024-12-23,-6.0,107.5,PPN Muara Baru,tongkol,7762.2
+2024-12-30,-6.0,107.5,PPN Muara Baru,layang,12420.5
+2023-01-02,-6.5,109.5,PPN Kejawanan,tongkol,9918.1
+2023-01-09,-6.5,109.5,PPN Kejawanan,layang,5468.6
+2023-01-16,-6.5,109.5,PPN Kejawanan,kembung,9640.9
+2023-01-23,-6.5,109.5,PPN Kejawanan,tongkol,7809.9
+2023-01-30,-6.5,109.5,PPN Kejawanan,kembung,7320.0
+2023-02-06,-6.5,109.5,PPN Kejawanan,layang,6381.6
+2023-02-13,-6.5,109.5,PPN Kejawanan,kembung,4742.0
+2023-02-20,-6.5,109.5,PPN Kejawanan,tongkol,10457.6
+2023-02-27,-6.5,109.5,PPN Kejawanan,kembung,4709.4
+2023-03-06,-6.5,109.5,PPN Kejawanan,tongkol,6640.2
+2023-03-13,-6.5,109.5,PPN Kejawanan,tongkol,6754.5
+2023-03-20,-6.5,109.5,PPN Kejawanan,tongkol,10449.2
+2023-03-27,-6.5,109.5,PPN Kejawanan,kembung,6706.3
+2023-04-03,-6.5,109.5,PPN Kejawanan,kembung,8756.3
+2023-04-10,-6.5,109.5,PPN Kejawanan,kembung,7798.9
+2023-04-17,-6.5,109.5,PPN Kejawanan,tongkol,8199.1
+2023-04-24,-6.5,109.5,PPN Kejawanan,kembung,6801.9
+2023-05-01,-6.5,109.5,PPN Kejawanan,tongkol,8917.2
+2023-05-08,-6.5,109.5,PPN Kejawanan,tongkol,9623.0
+2023-05-15,-6.5,109.5,PPN Kejawanan,kembung,10876.5
+2023-05-22,-6.5,109.5,PPN Kejawanan,kembung,9117.8
+2023-05-29,-6.5,109.5,PPN Kejawanan,tongkol,6930.8
+2023-06-05,-6.5,109.5,PPN Kejawanan,kembung,9177.1
+2023-06-12,-6.5,109.5,PPN Kejawanan,tongkol,5727.6
+2023-06-19,-6.5,109.5,PPN Kejawanan,tongkol,7789.8
+2023-06-26,-6.5,109.5,PPN Kejawanan,kembung,8795.1
+2023-07-03,-6.5,109.5,PPN Kejawanan,tongkol,9216.3
+2023-07-10,-6.5,109.5,PPN Kejawanan,layang,5183.6
+2023-07-17,-6.5,109.5,PPN Kejawanan,tongkol,9752.2
+2023-07-24,-6.5,109.5,PPN Kejawanan,tongkol,5891.1
+2023-07-31,-6.5,109.5,PPN Kejawanan,kembung,6632.9
+2023-08-07,-6.5,109.5,PPN Kejawanan,kembung,9473.0
+2023-08-14,-6.5,109.5,PPN Kejawanan,tongkol,11498.0
+2023-08-21,-6.5,109.5,PPN Kejawanan,tongkol,11724.2
+2023-08-28,-6.5,109.5,PPN Kejawanan,tongkol,10976.5
+2023-09-04,-6.5,109.5,PPN Kejawanan,tongkol,8833.3
+2023-09-11,-6.5,109.5,PPN Kejawanan,kembung,7398.4
+2023-09-18,-6.5,109.5,PPN Kejawanan,kembung,8936.8
+2023-09-25,-6.5,109.5,PPN Kejawanan,layang,8662.5
+2023-10-02,-6.5,109.5,PPN Kejawanan,kembung,8958.0
+2023-10-09,-6.5,109.5,PPN Kejawanan,layang,7678.5
+2023-10-16,-6.5,109.5,PPN Kejawanan,tongkol,11472.9
+2023-10-23,-6.5,109.5,PPN Kejawanan,kembung,9348.9
+2023-10-30,-6.5,109.5,PPN Kejawanan,kembung,9960.9
+2023-11-06,-6.5,109.5,PPN Kejawanan,layang,10814.2
+2023-11-13,-6.5,109.5,PPN Kejawanan,tongkol,9911.6
+2023-11-20,-6.5,109.5,PPN Kejawanan,tongkol,8720.8
+2023-11-27,-6.5,109.5,PPN Kejawanan,layang,7408.1
+2023-12-04,-6.5,109.5,PPN Kejawanan,tongkol,5264.7
+2023-12-11,-6.5,109.5,PPN Kejawanan,kembung,6697.3
+2023-12-18,-6.5,109.5,PPN Kejawanan,kembung,9823.4
+2023-12-25,-6.5,109.5,PPN Kejawanan,layang,4799.2
+2024-01-01,-6.5,109.5,PPN Kejawanan,kembung,7139.7
+2024-01-08,-6.5,109.5,PPN Kejawanan,kembung,4408.2
+2024-01-15,-6.5,109.5,PPN Kejawanan,layang,6895.6
+2024-01-22,-6.5,109.5,PPN Kejawanan,kembung,4157.8
+2024-01-29,-6.5,109.5,PPN Kejawanan,kembung,6489.4
+2024-02-05,-6.5,109.5,PPN Kejawanan,layang,7401.8
+2024-02-12,-6.5,109.5,PPN Kejawanan,layang,6769.5
+2024-02-19,-6.5,109.5,PPN Kejawanan,kembung,5708.2
+2024-02-26,-6.5,109.5,PPN Kejawanan,kembung,7097.0
+2024-03-04,-6.5,109.5,PPN Kejawanan,tongkol,5125.6
+2024-03-11,-6.5,109.5,PPN Kejawanan,tongkol,7742.5
+2024-03-18,-6.5,109.5,PPN Kejawanan,kembung,5681.0
+2024-03-25,-6.5,109.5,PPN Kejawanan,kembung,12329.6
+2024-04-01,-6.5,109.5,PPN Kejawanan,layang,9794.3
+2024-04-08,-6.5,109.5,PPN Kejawanan,kembung,9236.0
+2024-04-15,-6.5,109.5,PPN Kejawanan,layang,6777.7
+2024-04-22,-6.5,109.5,PPN Kejawanan,kembung,8320.5
+2024-04-29,-6.5,109.5,PPN Kejawanan,layang,8080.2
+2024-05-06,-6.5,109.5,PPN Kejawanan,tongkol,8644.3
+2024-05-13,-6.5,109.5,PPN Kejawanan,tongkol,6568.5
+2024-05-20,-6.5,109.5,PPN Kejawanan,tongkol,10064.6
+2024-05-27,-6.5,109.5,PPN Kejawanan,kembung,5063.0
+2024-06-03,-6.5,109.5,PPN Kejawanan,tongkol,8692.8
+2024-06-10,-6.5,109.5,PPN Kejawanan,kembung,6701.4
+2024-06-17,-6.5,109.5,PPN Kejawanan,kembung,7278.3
+2024-06-24,-6.5,109.5,PPN Kejawanan,tongkol,5795.5
+2024-07-01,-6.5,109.5,PPN Kejawanan,layang,8236.6
+2024-07-08,-6.5,109.5,PPN Kejawanan,tongkol,7672.9
+2024-07-15,-6.5,109.5,PPN Kejawanan,tongkol,16252.0
+2024-07-22,-6.5,109.5,PPN Kejawanan,tongkol,6461.0
+2024-07-29,-6.5,109.5,PPN Kejawanan,kembung,8115.1
+2024-08-05,-6.5,109.5,PPN Kejawanan,tongkol,10430.3
+2024-08-12,-6.5,109.5,PPN Kejawanan,kembung,7248.2
+2024-08-19,-6.5,109.5,PPN Kejawanan,tongkol,7777.0
+2024-08-26,-6.5,109.5,PPN Kejawanan,tongkol,10096.4
+2024-09-02,-6.5,109.5,PPN Kejawanan,tongkol,8209.1
+2024-09-09,-6.5,109.5,PPN Kejawanan,tongkol,8479.9
+2024-09-16,-6.5,109.5,PPN Kejawanan,tongkol,7493.5
+2024-09-23,-6.5,109.5,PPN Kejawanan,tongkol,10333.9
+2024-09-30,-6.5,109.5,PPN Kejawanan,kembung,8663.6
+2024-10-07,-6.5,109.5,PPN Kejawanan,tongkol,6162.0
+2024-10-14,-6.5,109.5,PPN Kejawanan,kembung,7574.3
+2024-10-21,-6.5,109.5,PPN Kejawanan,tongkol,5543.2
+2024-10-28,-6.5,109.5,PPN Kejawanan,tongkol,9007.8
+2024-11-04,-6.5,109.5,PPN Kejawanan,kembung,4410.6
+2024-11-11,-6.5,109.5,PPN Kejawanan,kembung,6254.1
+2024-11-18,-6.5,109.5,PPN Kejawanan,tongkol,6726.5
+2024-11-25,-6.5,109.5,PPN Kejawanan,tongkol,3819.2
+2024-12-02,-6.5,109.5,PPN Kejawanan,kembung,6181.9
+2024-12-09,-6.5,109.5,PPN Kejawanan,tongkol,10350.8
+2024-12-16,-6.5,109.5,PPN Kejawanan,tongkol,5198.3
+2024-12-23,-6.5,109.5,PPN Kejawanan,tongkol,6086.6
+2024-12-30,-6.5,109.5,PPN Kejawanan,tongkol,4364.8
+2023-01-02,-5.2,106.3,PPN Muara Baru,kembung,3029.2
+2023-01-09,-5.2,106.3,PPN Muara Baru,layang,3155.3
+2023-01-16,-5.2,106.3,PPN Muara Baru,tongkol,3674.6
+2023-01-23,-5.2,106.3,PPN Muara Baru,tongkol,8122.8
+2023-01-30,-5.2,106.3,PPN Muara Baru,layang,4584.1
+2023-02-06,-5.2,106.3,PPN Muara Baru,layang,4584.0
+2023-02-13,-5.2,106.3,PPN Muara Baru,layang,7175.7
+2023-02-20,-5.2,106.3,PPN Muara Baru,layang,5351.4
+2023-02-27,-5.2,106.3,PPN Muara Baru,kembung,5788.4
+2023-03-06,-5.2,106.3,PPN Muara Baru,kembung,5840.4
+2023-03-13,-5.2,106.3,PPN Muara Baru,layang,5206.3
+2023-03-20,-5.2,106.3,PPN Muara Baru,tongkol,4889.9
+2023-03-27,-5.2,106.3,PPN Muara Baru,kembung,7956.0
+2023-04-03,-5.2,106.3,PPN Muara Baru,tongkol,5277.9
+2023-04-10,-5.2,106.3,PPN Muara Baru,kembung,6805.4
+2023-04-17,-5.2,106.3,PPN Muara Baru,kembung,5185.9
+2023-04-24,-5.2,106.3,PPN Muara Baru,kembung,5780.4
+2023-05-01,-5.2,106.3,PPN Muara Baru,layang,7910.4
+2023-05-08,-5.2,106.3,PPN Muara Baru,tongkol,11550.6
+2023-05-15,-5.2,106.3,PPN Muara Baru,kembung,7775.5
+2023-05-22,-5.2,106.3,PPN Muara Baru,kembung,8183.8
+2023-05-29,-5.2,106.3,PPN Muara Baru,kembung,6727.3
+2023-06-05,-5.2,106.3,PPN Muara Baru,kembung,5288.7
+2023-06-12,-5.2,106.3,PPN Muara Baru,tongkol,10269.9
+2023-06-19,-5.2,106.3,PPN Muara Baru,kembung,9277.2
+2023-06-26,-5.2,106.3,PPN Muara Baru,tongkol,9211.0
+2023-07-03,-5.2,106.3,PPN Muara Baru,tongkol,5432.7
+2023-07-10,-5.2,106.3,PPN Muara Baru,kembung,9807.1
+2023-07-17,-5.2,106.3,PPN Muara Baru,layang,5718.5
+2023-07-24,-5.2,106.3,PPN Muara Baru,kembung,6052.2
+2023-07-31,-5.2,106.3,PPN Muara Baru,layang,4307.7
+2023-08-07,-5.2,106.3,PPN Muara Baru,tongkol,5914.4
+2023-08-14,-5.2,106.3,PPN Muara Baru,kembung,9382.9
+2023-08-21,-5.2,106.3,PPN Muara Baru,tongkol,5672.0
+2023-08-28,-5.2,106.3,PPN Muara Baru,layang,6527.0
+2023-09-04,-5.2,106.3,PPN Muara Baru,kembung,8297.4
+2023-09-11,-5.2,106.3,PPN Muara Baru,tongkol,5920.3
+2023-09-18,-5.2,106.3,PPN Muara Baru,tongkol,4404.0
+2023-09-25,-5.2,106.3,PPN Muara Baru,kembung,8684.4
+2023-10-02,-5.2,106.3,PPN Muara Baru,tongkol,9993.2
+2023-10-09,-5.2,106.3,PPN Muara Baru,layang,5932.0
+2023-10-16,-5.2,106.3,PPN Muara Baru,kembung,7221.1
+2023-10-23,-5.2,106.3,PPN Muara Baru,tongkol,7761.1
+2023-10-30,-5.2,106.3,PPN Muara Baru,tongkol,6379.5
+2023-11-06,-5.2,106.3,PPN Muara Baru,kembung,4694.3
+2023-11-13,-5.2,106.3,PPN Muara Baru,kembung,3364.4
+2023-11-20,-5.2,106.3,PPN Muara Baru,layang,3903.7
+2023-11-27,-5.2,106.3,PPN Muara Baru,layang,6670.3
+2023-12-04,-5.2,106.3,PPN Muara Baru,layang,5039.6
+2023-12-11,-5.2,106.3,PPN Muara Baru,tongkol,6309.5
+2023-12-18,-5.2,106.3,PPN Muara Baru,tongkol,5840.5
+2023-12-25,-5.2,106.3,PPN Muara Baru,tongkol,5098.8
+2024-01-01,-5.2,106.3,PPN Muara Baru,kembung,6584.2
+2024-01-08,-5.2,106.3,PPN Muara Baru,layang,2915.5
+2024-01-15,-5.2,106.3,PPN Muara Baru,tongkol,6675.1
+2024-01-22,-5.2,106.3,PPN Muara Baru,kembung,6248.3
+2024-01-29,-5.2,106.3,PPN Muara Baru,kembung,5569.1
+2024-02-05,-5.2,106.3,PPN Muara Baru,tongkol,11638.8
+2024-02-12,-5.2,106.3,PPN Muara Baru,kembung,4381.5
+2024-02-19,-5.2,106.3,PPN Muara Baru,layang,4311.0
+2024-02-26,-5.2,106.3,PPN Muara Baru,tongkol,6989.6
+2024-03-04,-5.2,106.3,PPN Muara Baru,kembung,7396.1
+2024-03-11,-5.2,106.3,PPN Muara Baru,layang,7807.7
+2024-03-18,-5.2,106.3,PPN Muara Baru,tongkol,9094.0
+2024-03-25,-5.2,106.3,PPN Muara Baru,tongkol,6994.6
+2024-04-01,-5.2,106.3,PPN Muara Baru,kembung,13381.5
+2024-04-08,-5.2,106.3,PPN Muara Baru,tongkol,7353.1
+2024-04-15,-5.2,106.3,PPN Muara Baru,tongkol,10265.3
+2024-04-22,-5.2,106.3,PPN Muara Baru,layang,5826.0
+2024-04-29,-5.2,106.3,PPN Muara Baru,tongkol,7693.3
+2024-05-06,-5.2,106.3,PPN Muara Baru,tongkol,5872.8
+2024-05-13,-5.2,106.3,PPN Muara Baru,layang,7841.0
+2024-05-20,-5.2,106.3,PPN Muara Baru,layang,9056.6
+2024-05-27,-5.2,106.3,PPN Muara Baru,layang,5667.8
+2024-06-03,-5.2,106.3,PPN Muara Baru,tongkol,5049.9
+2024-06-10,-5.2,106.3,PPN Muara Baru,kembung,4738.7
+2024-06-17,-5.2,106.3,PPN Muara Baru,tongkol,7890.3
+2024-06-24,-5.2,106.3,PPN Muara Baru,kembung,8165.5
+2024-07-01,-5.2,106.3,PPN Muara Baru,layang,6329.8
+2024-07-08,-5.2,106.3,PPN Muara Baru,kembung,9681.0
+2024-07-15,-5.2,106.3,PPN Muara Baru,tongkol,6551.3
+2024-07-22,-5.2,106.3,PPN Muara Baru,kembung,5680.6
+2024-07-29,-5.2,106.3,PPN Muara Baru,tongkol,6487.5
+2024-08-05,-5.2,106.3,PPN Muara Baru,layang,6098.8
+2024-08-12,-5.2,106.3,PPN Muara Baru,kembung,7641.2
+2024-08-19,-5.2,106.3,PPN Muara Baru,tongkol,6197.4
+2024-08-26,-5.2,106.3,PPN Muara Baru,tongkol,5201.1
+2024-09-02,-5.2,106.3,PPN Muara Baru,layang,7694.7
+2024-09-09,-5.2,106.3,PPN Muara Baru,kembung,5497.4
+2024-09-16,-5.2,106.3,PPN Muara Baru,tongkol,6361.1
+2024-09-23,-5.2,106.3,PPN Muara Baru,layang,7457.7
+2024-09-30,-5.2,106.3,PPN Muara Baru,tongkol,12212.4
+2024-10-07,-5.2,106.3,PPN Muara Baru,layang,5914.5
+2024-10-14,-5.2,106.3,PPN Muara Baru,kembung,5919.9
+2024-10-21,-5.2,106.3,PPN Muara Baru,tongkol,8724.2
+2024-10-28,-5.2,106.3,PPN Muara Baru,kembung,4588.2
+2024-11-04,-5.2,106.3,PPN Muara Baru,kembung,5575.0
+2024-11-11,-5.2,106.3,PPN Muara Baru,tongkol,6219.1
+2024-11-18,-5.2,106.3,PPN Muara Baru,tongkol,4295.2
+2024-11-25,-5.2,106.3,PPN Muara Baru,layang,5793.0
+2024-12-02,-5.2,106.3,PPN Muara Baru,kembung,2394.8
+2024-12-09,-5.2,106.3,PPN Muara Baru,tongkol,4649.6
+2024-12-16,-5.2,106.3,PPN Muara Baru,layang,6159.3
+2024-12-23,-5.2,106.3,PPN Muara Baru,layang,4877.9
+2024-12-30,-5.2,106.3,PPN Muara Baru,kembung,10586.3
